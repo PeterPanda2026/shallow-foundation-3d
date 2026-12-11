@@ -1,0 +1,18 @@
+strip rough  h=0.0500: Nc=5.6656 err=+10.19%  (1s)
+strip rough  h=0.0400: Nc=5.5613 err=+8.16%  (2s)
+strip rough  h=0.0320: Nc=5.4795 err=+6.57%  (3s)
+strip rough  h=0.0256: Nc=5.4114 err=+5.25%  (6s)
+  Richardson levels 1-3: Nc0=5.1823 (err +0.79%), p=1.09
+  Richardson levels 2-4: Nc0=5.0708 (err -1.38%), p=0.82
+  square/strip error ratio per level: [0.95, 0.86, 0.76, 0.64]
+  square excess over its own extrapolation vs strip excess over exact:
+    square +13.51% (vs 5.70)   strip +10.19%
+    square +10.79% (vs 5.70)   strip +8.16%
+    square +8.69% (vs 5.70)   strip +6.57%
+    square +6.98% (vs 5.70)   strip +5.25%
+strip smooth h=0.0500: Nc=5.4838 err=+6.66%  (2s)
+strip smooth h=0.0400: Nc=5.4113 err=+5.25%  (3s)
+strip smooth h=0.0320: Nc=5.3545 err=+4.14%  (4s)
+strip smooth h=0.0256: Nc=5.3076 err=+3.23%  (6s)
+  Richardson levels 1-3: Nc0=5.1500 (err +0.16%), p=1.10
+  Richardson levels 2-4: Nc0=5.0865 (err -1.07%), p=0.86

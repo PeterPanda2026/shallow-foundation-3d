@@ -1,0 +1,2 @@
+h = B/10: Nc = 5.5860; band FWHM at x = 1.0B: 0.700B = 7.0 elements; peak shear strain 0.127 at z = -0.35B
+h = B/20: Nc = 5.3758; band FWHM at x = 1.0B: 0.600B = 12.0 elements; peak shear strain 0.124 at z = -0.37B

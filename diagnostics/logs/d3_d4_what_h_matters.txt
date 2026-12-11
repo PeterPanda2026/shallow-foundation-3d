@@ -1,0 +1,21 @@
+D3a: refine only at the edge (outer counts fixed)
+  h_edge=0.05                                    elems=   216 dof=  1482 h_zone=0.1095B Nc=5.4434 err=+5.87% (1s)
+  h_edge=0.025                                   elems=   216 dof=  1482 h_zone=0.0975B Nc=5.3675 err=+4.39% (2s)
+  h_edge=0.0125                                  elems=   216 dof=  1482 h_zone=0.1085B Nc=5.3442 err=+3.94% (2s)
+  h_edge=0.00625                                 elems=   216 dof=  1482 h_zone=0.0981B Nc=5.3496 err=+4.04% (2s)
+D3b: refine element counts (h_edge fixed = 0.04)
+  counts x1                                      elems=   216 dof=  1482 h_zone=0.1025B Nc=5.4113 err=+5.25% (2s)
+  counts x2                                      elems=   864 dof=  5550 h_zone=0.0552B Nc=5.3433 err=+3.92% (8s)
+  counts x3                                      elems=  1944 dof= 12210 h_zone=0.0412B Nc=5.3299 err=+3.66% (26s)
+  counts x4                                      elems=  3456 dof= 21462 h_zone=0.0349B Nc=5.3250 err=+3.57% (62s)
+D4: uniform meshes over 0 <= x <= 3B, depth 2B
+  hex8 uniform h=B/10 (node spacing B/10)        elems=   600 dof=  3906 h_zone=0.1000B Nc=5.5722 err=+8.38% (3s)
+  hex8 uniform h=B/20 (node spacing B/20)        elems=  2400 dof= 15006 h_zone=0.0500B Nc=5.3662 err=+4.37% (29s)
+  hex8 uniform h=B/40 (node spacing B/40)        elems=  9600 dof= 58806 h_zone=0.0250B Nc=5.2585 err=+2.27% (427s)
+  hex8: observed order p = 0.94, 0.94
+  hex20 uniform h=B/5 (node spacing B/10)        elems=   150 dof=  3534 h_zone=0.2000B Nc=5.7800 err=+12.42% (4s)
+  hex20 uniform h=B/10 (node spacing B/20)       elems=   600 dof= 13359 h_zone=0.1000B Nc=5.3278 err=+3.62% (33s)
+  hex20 uniform h=B/20 (node spacing B/40)       elems=  2400 dof= 51909 h_zone=0.0500B Nc=5.2672 err=+2.44% (1140s)
+  hex20: observed order p = 1.78, 0.57
+
+[exited with code 0]

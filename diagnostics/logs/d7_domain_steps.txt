@@ -1,0 +1,6 @@
+baseline (2.5B x 2B, 14 steps)                   dof=  7425 Nc=6.4699 plateau=6.3676 conv=True (43s)
+larger domain 4B x 3.5B (same near-field sizes)  dof= 12138 Nc=6.4418 plateau=6.3275 conv=True (78s)
+28 load steps                                    dof=  7425 Nc=6.4711 plateau=6.3742 conv=True (59s)
+tighter tolerance 1e-9                           dof=  7425 Nc=6.4699 plateau=6.3676 conv=True (55s)
+
+[exited with code 0]
